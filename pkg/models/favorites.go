@@ -54,7 +54,7 @@ func addToFavorites(s *xorm.Session, entityID int64, a web.Auth, kind FavoriteKi
 	fav := &Favorite{
 		EntityID: entityID,
 		UserID:   u.ID,
-		Kind:     FavoriteKindProject,
+		Kind:     kind,
 	}
 
 	_, err = s.Insert(fav)
