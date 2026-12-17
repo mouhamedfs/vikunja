@@ -772,7 +772,7 @@
 				"moveProject": "Déplacer",
 				"color": "Définir la couleur",
 				"delete": "Supprimer",
-				"favorite": "Ajouter aux favoris",
+				"favorite": "Épingler la tâche",
 				"unfavorite": "Retirer des favoris"
 			}
 		},
